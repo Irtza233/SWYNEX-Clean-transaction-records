@@ -1,0 +1,42 @@
+EVIDENCE LOG: T01_normal_input
+======================================================================
+What this test checks: The real file with 525 rows
+Program run: .\scripts\clean_transactions.py --input .\input\retail-sales-raw.csv --outdir .\validation\test_runs\T01_normal
+Exit code (0 = finished normally, 2 = input problem): 0
+
+--- Text the program printed ---
+Raw rows read           : 525
+Exact duplicates removed: 25
+Quarantined rows        : 17
+Clean rows              : 483
+Check                   : 483 clean + 25 duplicates + 17 quarantined = 525 (matches the raw rows)
+Files written to        : C:\Users\HP\Documents\Task1_Clean_Transaction_Records\validation\test_runs\T01_normal
+
+--- Error text the program printed ---
+(nothing)
+
+--- Files created in the output folder ---
+  quality-log.csv (6421 bytes)
+  quality-summary.csv (1271 bytes)
+  retail-sales-clean.csv (28856 bytes)
+  retail-sales-duplicates-removed.csv (1555 bytes)
+  retail-sales-quarantine.csv (1264 bytes)
+
+Quarantined rows found (row number in raw file, order_id, reason):
+  38  ORD-0149  MISSING_UNIT_PRICE
+  78  ORD-0018  INVALID_DATE
+  85  ORD-0137  INVALID_DATE
+  90  ORD-0002  MISSING_UNIT_PRICE
+  103  ORD-0065  MISSING_UNIT_PRICE
+  113  ORD-0154  INVALID_DATE
+  123  ORD-0069  INVALID_DATE
+  135  ORD-0001  INVALID_DATE
+  147  ORD-0035  INVALID_DATE
+  205  ORD-0052  INVALID_DATE
+  220  ORD-0044  MISSING_UNIT_PRICE
+  258  ORD-0086  INVALID_DATE;MISSING_UNIT_PRICE
+  354  ORD-0103  INVALID_DATE
+  371  ORD-0128  MISSING_UNIT_PRICE
+  392  ORD-0107  MISSING_UNIT_PRICE
+  409  ORD-0120  INVALID_DATE
+  446  ORD-0023  MISSING_UNIT_PRICE

@@ -1,0 +1,4 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned,line_revenue,source_row
+ORD-8001,2026-03-01,North,Office,2,100,60,0,200.00,2
+ORD-8002,2026-03-02,East,Home,2,100,60,0,200.00,4
+ORD-8003,2026-03-02,East,Home,2,100,60,0,200.00,5

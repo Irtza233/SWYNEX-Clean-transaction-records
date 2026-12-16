@@ -1,0 +1,38 @@
+EVIDENCE LOG: T03_constraint_violation
+======================================================================
+What this test checks: 13 rows that each break one rule, and 1 good row
+Program run: .\scripts\clean_transactions.py --input .\validation\test_inputs\synthetic_constraint_violations.csv --outdir .\validation\test_runs\T03_constraint_violations
+Exit code (0 = finished normally, 2 = input problem): 0
+
+--- Text the program printed ---
+Raw rows read           : 14
+Exact duplicates removed: 0
+Quarantined rows        : 13
+Clean rows              : 1
+Check                   : 1 clean + 0 duplicates + 13 quarantined = 14 (matches the raw rows)
+Files written to        : C:\Users\HP\Documents\Task1_Clean_Transaction_Records\validation\test_runs\T03_constraint_violations
+
+--- Error text the program printed ---
+(nothing)
+
+--- Files created in the output folder ---
+  quality-log.csv (1313 bytes)
+  quality-summary.csv (2244 bytes)
+  retail-sales-clean.csv (146 bytes)
+  retail-sales-duplicates-removed.csv (104 bytes)
+  retail-sales-quarantine.csv (900 bytes)
+
+Reason given for each quarantined row:
+  ORD-9002   INVALID_QUANTITY
+  ORD-9003   INVALID_QUANTITY
+  ORD-9004   INVALID_UNIT_PRICE
+  ORD-9005   INVALID_UNIT_PRICE
+  ORD-9006   INVALID_RETURNED
+  ORD-9007   INVALID_REGION
+  ORD-9008   INVALID_DATE
+  ORD-9009   INVALID_DATE
+  ORDX-9010  ORDER_ID_FORMAT
+  ORD-9011   INVALID_CATEGORY
+  ORD-9012   INVALID_UNIT_COST
+  ORD-9013   MISSING_UNIT_PRICE
+  ORD-9014   MALFORMED_ROW

@@ -1,0 +1,3 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned,source_row,quarantine_reasons
+ORD-8004,2026-03-03,West,Office,1,250,100,0,6,CONFLICTING_ORDER_ID
+ORD-8004,2026-03-03,West,Office,5,250,100,0,7,CONFLICTING_ORDER_ID

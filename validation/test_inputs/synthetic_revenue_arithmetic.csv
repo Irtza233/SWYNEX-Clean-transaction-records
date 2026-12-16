@@ -1,0 +1,5 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+ORD-7001,2026-04-01,North,Office,3,19.99,10.00,0
+ORD-7002,2026-04-02,North,Office,4,80,50,1
+ORD-7003,2026-04-03,South,Home,7,0.10,0.05,0
+ORD-7004,2026-04-04,East,Home,2,250,100,0

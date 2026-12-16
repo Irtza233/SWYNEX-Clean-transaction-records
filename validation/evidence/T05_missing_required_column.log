@@ -1,0 +1,15 @@
+EVIDENCE LOG: T05_missing_required_column
+======================================================================
+What this test checks: The header has no unit_price column
+Program run: .\scripts\clean_transactions.py --input .\validation\test_inputs\synthetic_missing_column.csv --outdir .\validation\test_runs\T05_missing_column
+Exit code (0 = finished normally, 2 = input problem): 2
+
+--- Text the program printed ---
+(nothing)
+
+--- Error text the program printed ---
+INPUT ERROR: Missing required column(s): unit_price
+No output files were written.
+
+--- Files created in the output folder ---
+  (no files were created)

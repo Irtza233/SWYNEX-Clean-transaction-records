@@ -1,0 +1,53 @@
+log_id,source_row,order_id,check,issue_found,action_taken,original_value,new_value
+L0001,6,ORD-0164,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[home ],[Home]
+L0002,38,ORD-0149,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0003,61,ORD-0004,exact_duplicate,Identical to the row at source_row 44 in all 8 fields,"Removed, first copy at source_row 44 kept",,
+L0004,70,ORD-0141,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[home ],[Home]
+L0005,78,ORD-0018,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0006,85,ORD-0137,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0007,90,ORD-0002,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0008,103,ORD-0065,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0009,113,ORD-0154,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0010,123,ORD-0069,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0011,135,ORD-0001,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0012,138,ORD-0013,exact_duplicate,Identical to the row at source_row 74 in all 8 fields,"Removed, first copy at source_row 74 kept",,
+L0013,139,ORD-0002,exact_duplicate,Identical to the row at source_row 90 in all 8 fields,"Removed, first copy at source_row 90 kept",,
+L0014,147,ORD-0035,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0015,165,ORD-0118,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[office ],[Office]
+L0016,189,ORD-0001,exact_duplicate,Identical to the row at source_row 135 in all 8 fields,"Removed, first copy at source_row 135 kept",,
+L0017,200,ORD-0003,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[electronics ],[Electronics]
+L0018,205,ORD-0052,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0019,208,ORD-0003,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[electronics ],[Electronics]
+L0020,208,ORD-0003,exact_duplicate,Identical to the row at source_row 200 in all 8 fields,"Removed, first copy at source_row 200 kept",,
+L0021,220,ORD-0044,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0022,229,ORD-0007,exact_duplicate,Identical to the row at source_row 79 in all 8 fields,"Removed, first copy at source_row 79 kept",,
+L0023,235,ORD-0016,exact_duplicate,Identical to the row at source_row 128 in all 8 fields,"Removed, first copy at source_row 128 kept",,
+L0024,241,ORD-0024,exact_duplicate,Identical to the row at source_row 99 in all 8 fields,"Removed, first copy at source_row 99 kept",,
+L0025,258,ORD-0086,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0026,258,ORD-0086,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0027,277,ORD-0011,exact_duplicate,Identical to the row at source_row 98 in all 8 fields,"Removed, first copy at source_row 98 kept",,
+L0028,315,ORD-0012,exact_duplicate,Identical to the row at source_row 40 in all 8 fields,"Removed, first copy at source_row 40 kept",,
+L0029,317,ORD-0009,exact_duplicate,Identical to the row at source_row 122 in all 8 fields,"Removed, first copy at source_row 122 kept",,
+L0030,320,ORD-0026,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[accessories ],[Accessories]
+L0031,329,ORD-0008,exact_duplicate,Identical to the row at source_row 27 in all 8 fields,"Removed, first copy at source_row 27 kept",,
+L0032,354,ORD-0103,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0033,357,ORD-0019,exact_duplicate,Identical to the row at source_row 52 in all 8 fields,"Removed, first copy at source_row 52 kept",,
+L0034,371,ORD-0128,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0035,381,ORD-0049,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[home ],[Home]
+L0036,384,ORD-0018,exact_duplicate,Identical to the row at source_row 78 in all 8 fields,"Removed, first copy at source_row 78 kept",,
+L0037,392,ORD-0107,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0038,398,ORD-0072,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[home ],[Home]
+L0039,401,ORD-0022,exact_duplicate,Identical to the row at source_row 238 in all 8 fields,"Removed, first copy at source_row 238 kept",,
+L0040,402,ORD-0021,exact_duplicate,Identical to the row at source_row 325 in all 8 fields,"Removed, first copy at source_row 325 kept",,
+L0041,409,ORD-0120,invalid_date,date is not a real date in the form YYYY-MM-DD,Quarantined,[invalid-date],
+L0042,432,ORD-0006,exact_duplicate,Identical to the row at source_row 28 in all 8 fields,"Removed, first copy at source_row 28 kept",,
+L0043,446,ORD-0023,missing_unit_price,unit_price is missing (blank),Quarantined,[],
+L0044,453,ORD-0025,exact_duplicate,Identical to the row at source_row 319 in all 8 fields,"Removed, first copy at source_row 319 kept",,
+L0045,465,ORD-0005,exact_duplicate,Identical to the row at source_row 377 in all 8 fields,"Removed, first copy at source_row 377 kept",,
+L0046,467,ORD-0014,exact_duplicate,Identical to the row at source_row 14 in all 8 fields,"Removed, first copy at source_row 14 kept",,
+L0047,469,ORD-0023,exact_duplicate,Identical to the row at source_row 446 in all 8 fields,"Removed, first copy at source_row 446 kept",,
+L0048,472,ORD-0010,exact_duplicate,Identical to the row at source_row 454 in all 8 fields,"Removed, first copy at source_row 454 kept",,
+L0049,480,ORD-0020,exact_duplicate,Identical to the row at source_row 197 in all 8 fields,"Removed, first copy at source_row 197 kept",,
+L0050,496,ORD-0095,tidy_category,Category label has extra spaces and different capital letters,"Tidied, row kept",[home ],[Home]
+L0051,503,ORD-0015,exact_duplicate,Identical to the row at source_row 3 in all 8 fields,"Removed, first copy at source_row 3 kept",,
+L0052,525,ORD-0017,exact_duplicate,Identical to the row at source_row 489 in all 8 fields,"Removed, first copy at source_row 489 kept",,

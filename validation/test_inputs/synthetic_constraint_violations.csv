@@ -1,0 +1,15 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+ORD-9001,2026-01-05,North,Office,2,100,60,0
+ORD-9002,2026-01-06,North,Office,-3,100,60,0
+ORD-9003,2026-01-07,South,Home,2.5,100,60,0
+ORD-9004,2026-01-08,East,Home,1,abc,60,0
+ORD-9005,2026-01-09,West,Home,1,0,60,0
+ORD-9006,2026-01-10,North,Office,1,100,60,2
+ORD-9007,2026-01-11,Central,Office,1,100,60,0
+ORD-9008,2026-02-30,North,Office,1,100,60,0
+ORD-9009,2026/01/12,North,Office,1,100,60,0
+ORDX-9010,2026-01-13,North,Office,1,100,60,0
+ORD-9011,2026-01-14,North,Toys,1,100,60,0
+ORD-9012,2026-01-15,North,Office,1,100,,0
+ORD-9013,2026-01-16,North,Office,1,,60,0
+ORD-9014,2026-01-17,North,Office,1

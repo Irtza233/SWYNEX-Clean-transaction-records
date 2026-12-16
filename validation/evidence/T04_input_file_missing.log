@@ -1,0 +1,15 @@
+EVIDENCE LOG: T04_input_file_missing
+======================================================================
+What this test checks: The input file path does not exist
+Program run: .\scripts\clean_transactions.py --input .\validation\test_inputs\this_file_does_not_exist.csv --outdir .\validation\test_runs\T04_file_not_found
+Exit code (0 = finished normally, 2 = input problem): 2
+
+--- Text the program printed ---
+(nothing)
+
+--- Error text the program printed ---
+INPUT ERROR: Input file not found: C:\Users\HP\Documents\Task1_Clean_Transaction_Records\validation\test_inputs\this_file_does_not_exist.csv
+No output files were written.
+
+--- Files created in the output folder ---
+  (no files were created)

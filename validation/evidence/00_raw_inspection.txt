@@ -1,0 +1,47 @@
+RAW DATA INSPECTION: C:\Users\HP\Documents\Task1_Clean_Transaction_Records\input\retail-sales-raw.csv
+======================================================================
+Data rows: 525
+Columns  : 8 ['order_id', 'date', 'region', 'category', 'quantity', 'unit_price', 'unit_cost', 'returned']
+
+1) BLANK VALUES IN EACH COLUMN
+   order_id    0
+   date        0
+   region      0
+   category    0
+   quantity    0
+   unit_price  10
+   unit_cost   0
+   returned    0
+
+2) MISSING PRICES (unit_price is blank)
+   Rows with a blank unit_price: 10
+   (row number in file, order_id): [(38, 'ORD-0149'), (90, 'ORD-0002'), (103, 'ORD-0065'), (139, 'ORD-0002'), (220, 'ORD-0044'), (258, 'ORD-0086'), (371, 'ORD-0128'), (392, 'ORD-0107'), (446, 'ORD-0023'), (469, 'ORD-0023')]
+
+3) INVALID DATES (not a real date in the form YYYY-MM-DD)
+   Rows with an invalid date: 12
+   (row number in file, order_id, value): [(78, 'ORD-0018', 'invalid-date'), (85, 'ORD-0137', 'invalid-date'), (113, 'ORD-0154', 'invalid-date'), (123, 'ORD-0069', 'invalid-date'), (135, 'ORD-0001', 'invalid-date'), (147, 'ORD-0035', 'invalid-date'), (189, 'ORD-0001', 'invalid-date'), (205, 'ORD-0052', 'invalid-date'), (258, 'ORD-0086', 'invalid-date'), (354, 'ORD-0103', 'invalid-date'), (384, 'ORD-0018', 'invalid-date'), (409, 'ORD-0120', 'invalid-date')]
+   Shapes of the date text (digits shown as 9): {'9999-99-99': 513, 'invalid-date': 12}
+
+4) DUPLICATE ORDER IDS
+   Different order_id values in the file    : 500
+   order_ids that appear more than once     : 25
+   Rows that belong to those order_ids      : 50
+   order_ids whose copies are identical     : 25
+   order_ids whose copies differ            : 0
+   Extra copies (rows after the first copy) : 25
+
+5) CATEGORY NAMES AS THEY APPEAR IN THE FILE (square brackets show spaces)
+   [Accessories]  125
+   [Electronics]  141
+   [Home]  128
+   [Office]  122
+   [accessories ]  1
+   [electronics ]  2
+   [home ]  5
+   [office ]  1
+
+6) OTHER COLUMNS
+   region   : {'North': 137, 'East': 146, 'West': 118, 'South': 124}
+   returned : {'1': 41, '0': 484}
+   quantity : {'1': 65, '2': 61, '3': 64, '4': 65, '5': 69, '6': 80, '7': 50, '8': 71}
+   unit_price: {'': 10, '120': 92, '250': 129, '450': 99, '80': 103, '900': 92}

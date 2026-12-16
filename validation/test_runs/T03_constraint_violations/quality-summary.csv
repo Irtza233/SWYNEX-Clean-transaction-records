@@ -1,0 +1,26 @@
+metric,value,note
+raw_data_rows_read,14,data rows in the input file (header not counted)
+blank_lines_skipped,0,completely empty lines that were ignored
+exact_duplicate_rows_removed,0,identical in all 8 fields; first copy kept
+distinct_order_ids_with_removed_copies,0,how many order_id values had extra copies
+rows_after_duplicate_removal,14,
+quarantined_rows,13,rows that broke a rule
+quarantined_rows_with_MALFORMED_ROW,1,Row has a different number of fields than the header (one row can have more than one problem)
+quarantined_rows_with_ORDER_ID_FORMAT,1,order_id does not look like ORD-1234 (one row can have more than one problem)
+quarantined_rows_with_INVALID_DATE,2,date is not a real date in the form YYYY-MM-DD (one row can have more than one problem)
+quarantined_rows_with_INVALID_REGION,1,"region is not North, South, East or West (one row can have more than one problem)"
+quarantined_rows_with_INVALID_CATEGORY,1,"category is not Electronics, Home, Accessories or Office (one row can have more than one problem)"
+quarantined_rows_with_INVALID_QUANTITY,2,quantity is not a whole number above 0 (one row can have more than one problem)
+quarantined_rows_with_MISSING_UNIT_PRICE,1,unit_price is missing (blank) (one row can have more than one problem)
+quarantined_rows_with_INVALID_UNIT_PRICE,2,unit_price is not a number above 0 (one row can have more than one problem)
+quarantined_rows_with_INVALID_UNIT_COST,1,unit_cost is missing or not a number above 0 (one row can have more than one problem)
+quarantined_rows_with_INVALID_RETURNED,1,returned is not 0 or 1 (one row can have more than one problem)
+quarantined_rows_with_both_INVALID_DATE_and_MISSING_UNIT_PRICE,0,counted only once in quarantined_rows
+clean_rows,1,rows in the clean file
+reconciliation_clean+duplicates+quarantined,14,must be equal to raw_data_rows_read
+reconciliation_status,PASS,clean + duplicates + quarantined equals the raw rows
+category_labels_standardised_rows,0,spaces removed and capital letters fixed
+clean_rows_returned_1,0,kept in the clean file; line_revenue left empty
+clean_rows_with_line_revenue,1,rows where returned is 0
+sum_line_revenue_clean_non_returned,200.00,total of quantity x unit_price
+order_id_unique_in_clean,YES,checked by the program

@@ -1,0 +1,17 @@
+metric,value,note
+raw_data_rows_read,6,data rows in the input file (header not counted)
+blank_lines_skipped,0,completely empty lines that were ignored
+exact_duplicate_rows_removed,1,identical in all 8 fields; first copy kept
+distinct_order_ids_with_removed_copies,1,how many order_id values had extra copies
+rows_after_duplicate_removal,5,
+quarantined_rows,2,rows that broke a rule
+quarantined_rows_with_CONFLICTING_ORDER_ID,2,the same order_id appears with different details (one row can have more than one problem)
+quarantined_rows_with_both_INVALID_DATE_and_MISSING_UNIT_PRICE,0,counted only once in quarantined_rows
+clean_rows,3,rows in the clean file
+reconciliation_clean+duplicates+quarantined,6,must be equal to raw_data_rows_read
+reconciliation_status,PASS,clean + duplicates + quarantined equals the raw rows
+category_labels_standardised_rows,1,spaces removed and capital letters fixed
+clean_rows_returned_1,0,kept in the clean file; line_revenue left empty
+clean_rows_with_line_revenue,3,rows where returned is 0
+sum_line_revenue_clean_non_returned,600.00,total of quantity x unit_price
+order_id_unique_in_clean,YES,checked by the program

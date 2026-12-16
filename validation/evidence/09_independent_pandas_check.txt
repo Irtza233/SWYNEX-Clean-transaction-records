@@ -1,0 +1,11 @@
+what we compare                                  pandas       output files result
+raw rows                                         525          525          MATCH
+exact duplicates                                 25           25           MATCH
+quarantined rows                                 17           17           MATCH
+clean rows                                       483          483          MATCH
+invalid-date rows (after duplicates removed)     10           10           MATCH
+missing-price rows (after duplicates removed)    8            8            MATCH
+total line_revenue                               699180.0     699180.0     MATCH
+same set of order_ids in the clean file          True         True         MATCH
+
+OVERALL: EVERYTHING MATCHES

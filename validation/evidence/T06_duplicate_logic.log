@@ -1,0 +1,23 @@
+EVIDENCE LOG: T06_duplicate_logic
+======================================================================
+What this test checks: Exact copy, same amounts, and conflicting copy
+Program run: .\scripts\clean_transactions.py --input .\validation\test_inputs\synthetic_duplicates_logic.csv --outdir .\validation\test_runs\T06_duplicate_logic
+Exit code (0 = finished normally, 2 = input problem): 0
+
+--- Text the program printed ---
+Raw rows read           : 6
+Exact duplicates removed: 1
+Quarantined rows        : 2
+Clean rows              : 3
+Check                   : 3 clean + 1 duplicates + 2 quarantined = 6 (matches the raw rows)
+Files written to        : C:\Users\HP\Documents\Task1_Clean_Transaction_Records\validation\test_runs\T06_duplicate_logic
+
+--- Error text the program printed ---
+(nothing)
+
+--- Files created in the output folder ---
+  quality-log.csv (550 bytes)
+  quality-summary.csv (1149 bytes)
+  retail-sales-clean.csv (246 bytes)
+  retail-sales-duplicates-removed.csv (156 bytes)
+  retail-sales-quarantine.csv (233 bytes)

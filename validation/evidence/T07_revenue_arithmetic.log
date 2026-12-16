@@ -1,0 +1,23 @@
+EVIDENCE LOG: T07_revenue_arithmetic
+======================================================================
+What this test checks: quantity x unit_price, decimals, and returned rows
+Program run: .\scripts\clean_transactions.py --input .\validation\test_inputs\synthetic_revenue_arithmetic.csv --outdir .\validation\test_runs\T07_revenue_arithmetic
+Exit code (0 = finished normally, 2 = input problem): 0
+
+--- Text the program printed ---
+Raw rows read           : 4
+Exact duplicates removed: 0
+Quarantined rows        : 0
+Clean rows              : 4
+Check                   : 4 clean + 0 duplicates + 0 quarantined = 4 (matches the raw rows)
+Files written to        : C:\Users\HP\Documents\Task1_Clean_Transaction_Records\validation\test_runs\T07_revenue_arithmetic
+
+--- Error text the program printed ---
+(nothing)
+
+--- Files created in the output folder ---
+  quality-log.csv (83 bytes)
+  quality-summary.csv (1014 bytes)
+  retail-sales-clean.csv (299 bytes)
+  retail-sales-duplicates-removed.csv (104 bytes)
+  retail-sales-quarantine.csv (99 bytes)

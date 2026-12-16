@@ -1,0 +1,15 @@
+EVIDENCE LOG: T02_empty_input__empty_header_only
+======================================================================
+What this test checks: Empty input: synthetic_empty_header_only.csv
+Program run: .\scripts\clean_transactions.py --input .\validation\test_inputs\synthetic_empty_header_only.csv --outdir .\validation\test_runs\T02_empty_header_only
+Exit code (0 = finished normally, 2 = input problem): 2
+
+--- Text the program printed ---
+(nothing)
+
+--- Error text the program printed ---
+INPUT ERROR: Input file has a header but no data rows: C:\Users\HP\Documents\Task1_Clean_Transaction_Records\validation\test_inputs\synthetic_empty_header_only.csv
+No output files were written.
+
+--- Files created in the output folder ---
+  (no files were created)
